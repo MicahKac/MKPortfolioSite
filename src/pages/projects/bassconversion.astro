@@ -1,0 +1,12 @@
+---
+import ProjectsBlog from "../../layouts/projects-blog.astro";
+import Content, { frontmatter } from '../../components/projects-md/bassconversion.mdx';
+
+---
+
+<ProjectsBlog>
+    <h2>{frontmatter.title}</h2>
+    <h4>{frontmatter.description}</h4>
+    <h5>{new Date(frontmatter.date).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}</h5>
+    <Content />
+</ProjectsBlog>

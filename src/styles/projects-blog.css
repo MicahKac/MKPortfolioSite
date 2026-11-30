@@ -1,0 +1,57 @@
+#page-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: min(15vw, 170px);
+    padding-top: 5vw;
+    margin: auto;
+    margin-top: 0;
+    max-width: 1750px;
+    flex-wrap: wrap;
+    font-size: min(max(2.8vw, 0px),48px);
+    flex-shrink: 0;
+    gap: .5em;
+}
+
+h2 {
+    font-family: Orbitron;
+    font-size: 1.5em;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-bottom: .15em;
+    border-style: solid;
+    border-color: var(--primary-color);
+}
+
+h4 {
+    font-family: "Exo 2";
+    font-size: .65em;
+    margin: 0;
+    padding: 0;
+}
+
+h5 {
+    font-family: "WDXL Lubrifont TC";
+    font-size: .75em;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-bottom: .17em;
+    border-style: solid;
+    border-color: var(--secondary-color);
+}
+
+p {
+    font-size: .5em;
+    margin: 0;
+    padding: 0;
+    font-family: 'Exo 2', 'Roboto', 'Sans-serif'; 
+    line-height: 1.25em;
+}
+
+img {
+    max-width: 40%;
+    height: auto;
+}
