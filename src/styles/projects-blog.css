@@ -1,6 +1,6 @@
 #page-content{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: flex-start;
     align-items: flex-start;
     padding: min(15vw, 170px);
@@ -36,6 +36,8 @@ h5 {
     font-family: "WDXL Lubrifont TC";
     font-size: .75em;
     margin: 0;
+    margin-right: 75%;
+    margin-bottom: 1em;
     padding: 0;
     border: 0;
     border-bottom: .17em;
@@ -44,6 +46,14 @@ h5 {
 }
 
 p {
+    display: flex;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: start;
+    gap: 2%;
+    min-width: 50vw;
+    max-width: 100%;
     font-size: .5em;
     margin: 0;
     padding: 0;
@@ -52,6 +62,7 @@ p {
 }
 
 img {
-    max-width: 40%;
+    display: flex;
+    max-width: 20vw;  
     height: auto;
 }

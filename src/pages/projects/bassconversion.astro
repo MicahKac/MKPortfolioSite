@@ -7,6 +7,6 @@ import Content, { frontmatter } from '../../components/projects-md/bassconversio
 <ProjectsBlog>
     <h2>{frontmatter.title}</h2>
     <h4>{frontmatter.description}</h4>
-    <h5>{new Date(frontmatter.date).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}</h5>
+    <h5>{new Date(frontmatter.date).toLocaleDateString("en-US",{day: "numeric", month: "short", year: "numeric", timeZone: "UTC"})}</h5>
     <Content />
 </ProjectsBlog>
