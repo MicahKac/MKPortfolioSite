@@ -3,6 +3,7 @@ import ProjectsBlog from "../../layouts/projects-blog.astro";
 import Content, { frontmatter } from '../../components/projects-md/bassconversion.mdx';
 
 ---
+<title>{frontmatter.title}</title>
 
 <ProjectsBlog>
     <h2>{frontmatter.title}</h2>
