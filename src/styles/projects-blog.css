@@ -1,6 +1,6 @@
 #page-content{
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
     padding: min(15vw, 170px);
@@ -8,7 +8,7 @@
     margin: auto;
     margin-top: 0;
     max-width: 1750px;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     font-size: min(max(2.8vw, 0px),48px);
     flex-shrink: 0;
     gap: .5em;
@@ -47,9 +47,8 @@ h5 {
 
 p {
     display: flex;
-    flex-wrap: wrap;
     flex-shrink: 0;
-    align-items: center;
+    align-items: start;
     justify-content: start;
     gap: 2%;
     min-width: 50vw;
@@ -63,6 +62,6 @@ p {
 
 img {
     display: flex;
-    max-width: 20vw;  
+    max-width: 25vw;  
     height: auto;
 }

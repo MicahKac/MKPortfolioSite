@@ -1,0 +1,30 @@
+#contact-container{
+    min-height: 90vh;
+    height: calc(95vh - 50px);
+}
+
+#contact-content{
+    display: flex;
+    justify-content: center;
+    padding: min(15vw, 170px);
+    padding-top: 5vw;
+    margin: auto;
+    margin-top: 0;
+    max-width: 1750px;
+    flex-wrap: wrap;
+    gap: 1vw;
+    font-size: min(max(2.8vw, 0px),48px);
+    flex-shrink: 0;
+
+}
+
+h2 {
+    font-family: Orbitron;
+    font-size: 1.25em;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-bottom: .15em;
+    border-style: solid;
+    border-color: var(--primary-color);
+}
